@@ -1,6 +1,6 @@
 # Splash Screen y Pantallas de Carga
 
-Demo breve para exposicion de Programación móvil.
+Demo breve para exposición de Programación móvil.
 
 ## Como usarla desde cualquier PC
 
